@@ -56,7 +56,7 @@
     "crypto-js": "^4.2.0",
     "date-fns": "^4.1.0",
     "dexie": "^4.2.1",
-    "firebase": "^12.10.0",
+    "firebase": "^13.5.1",
     "framer-motion": "^12.23.25",
     "html-to-image": "^1.11.13",
     "jspdf": "^4.2.1",
